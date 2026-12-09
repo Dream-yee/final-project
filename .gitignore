@@ -1,0 +1,9 @@
+inventory
+checker
+*.exe
+runs/
+.DS_Store
+*.HEIC
+*.jpg
+checker.c
+tests/
